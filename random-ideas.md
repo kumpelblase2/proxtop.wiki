@@ -1,0 +1,2 @@
+- Add custom url scheme such as proxtop://view/anime/123, proxtop://open/manga/123 or proxtop://add/user/123
+- Show friend requests nicely
